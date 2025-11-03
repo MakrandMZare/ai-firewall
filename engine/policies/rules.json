@@ -1,0 +1,5 @@
+{
+  "block": ["SSN", "Injection"],
+  "redact": ["EMAIL"],
+  "warn": ["Toxicity"]
+}
